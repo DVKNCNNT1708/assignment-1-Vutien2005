@@ -4,11 +4,11 @@ Thư mục này dùng để nộp minh chứng thiết lập môi trường lab.
 
 ## Sinh viên điền thông tin
 
-- Họ tên:
-- Mã sinh viên:
-- Nhóm:
-- Vai trò dự kiến trong nhóm:
-- Hệ điều hành:
+- Họ tên: Vũ Ngọc Tiến
+- Mã sinh viên: 1771020668
+- Nhóm: 7
+- Vai trò dự kiến trong nhóm: Xử lý các logic và actor đến hệ thống
+- Hệ điều hành: Windonw
 - Ghi chú:
 
 ## Các file minh chứng nên có
